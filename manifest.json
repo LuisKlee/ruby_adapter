@@ -1,0 +1,32 @@
+{
+  "name": "ruby_adapter",
+  "version": "0.1.0",
+  "description": "Ruby Bridge ???????? HTTP ? Ruby ?????",
+  "author": "luiklee",
+  "dependencies": {
+    "plugins": [],
+    "components": []
+  },
+  "include": [
+    {
+      "component_type": "adapter",
+      "component_name": "ruby_bridge_adapter",
+      "dependencies": [],
+      "enabled": true
+    }
+  ],
+  "entry_point": "plugin.py",
+  "min_core_version": "1.0.0",
+  "python_dependencies": [
+    "httpx>=0.27.0"
+  ],
+  "dependencies_required": true,
+  "categories": [
+    "tool"
+  ],
+  "tags": [
+    "adapter",
+    "bridge",
+    "ruby"
+  ]
+}
